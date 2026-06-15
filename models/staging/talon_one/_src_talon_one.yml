@@ -1,0 +1,11 @@
+sources:
+  - name : talon_one
+    database : XOM_CHEMICALS_RAW_DEV
+    schema : TALON_ONE
+    tables : 
+      - name : TB_PROFILE
+      - name : TB_ACTIVITY
+      - name : TB_RECEIPT_SCAN
+      - name : TB_LOYALTY_REDEMPTION
+      - name : TB_ACHIEVEMENT
+      

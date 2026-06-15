@@ -1,0 +1,11 @@
+snapshots:
+  - name : tb_profile_snapshot
+    relation: source('talon_one','TB_PROFILE')
+    description: snapshot using timestamp strategy type for profile table
+    config:
+      database: XOM_CHEMICALS_CURATED_DEV
+      #schema: dbt_hitesh
+      strategy: timestamp
+      unique_key: id
+      updated_at: updated_at
+      hard_deletes: invalidate
