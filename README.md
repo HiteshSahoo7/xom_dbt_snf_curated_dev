@@ -1,15 +1,14 @@
-Welcome to your new dbt project!
+# XOM Loyalty Analytics
 
-### Using the starter project
+End-to-end Snowflake + dbt project implementing:
 
-Try running the following commands:
-- dbt run
-- dbt test
+- Raw → Snapshot → Stage → Dimension → Fact
+- SCD Type 2 using dbt Snapshots
+- Customer360
+- Product Performance Mart
+- Loyalty Performance Mart
 
-
-### Resources:
-- Learn more about dbt [in the docs](https://docs.getdbt.com/docs/introduction)
-- Check out [Discourse](https://discourse.getdbt.com/) for commonly asked questions and answers
-- Join the [chat](https://community.getdbt.com/) on Slack for live discussions and support
-- Find [dbt events](https://events.getdbt.com) near you
-- Check out [the blog](https://blog.getdbt.com/) for the latest news on dbt's development and best practices
+Tech Stack:
+- Snowflake
+- dbt Core
+- GitHub

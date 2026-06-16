@@ -1,0 +1,55 @@
+name: product_performance
+
+description: Product sales performance metrics for loyalty analytics
+
+tables:
+
+  - name: PRODUCT_PERFORMANCE
+
+    description: Daily product sales performance
+
+    dimensions:
+
+      - name: product_name
+        expr: PRODUCT_NAME
+        description: Product name
+
+      - name: product_category
+        expr: PRODUCT_CATEGORY
+        description: Product category
+
+      - name: sku_id
+        expr: SKU_ID
+        description: Product SKU
+
+      - name: date_key
+        expr: DATE_KEY
+        description: Transaction date
+
+    measures:
+
+      - name: revenue
+        expr: REVENUE
+        agg: sum
+        description: Total revenue generated
+
+      - name: quantity_sold
+        expr: QUANTITY_SOLD
+        agg: sum
+        description: Total quantity sold
+
+      - name: receipt_count
+        expr: RECEIPT_COUNT
+        agg: sum
+        description: Number of receipts
+
+      - name: customer_count
+        expr: CUSTOMER_COUNT
+        agg: sum
+        description: Number of customers
+
+    metrics:
+
+      - name: average_selling_price
+        description: Average selling price
+        expr: revenue / quantity_sold

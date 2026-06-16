@@ -4,7 +4,7 @@ snapshots:
     description: snapshot using timestamp strategy type for profile table
     config:
       database: XOM_CHEMICALS_CURATED_DEV
-      #schema: dbt_hitesh
+      #schema: dbt_hsahoo #Schema already defined in profile.yml file adding here will concat
       strategy: timestamp
       unique_key: id
       updated_at: updated_at
